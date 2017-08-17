@@ -1,0 +1,3 @@
+Even tough it should not be a necessity to have a any physical furniture especially to use the vrkspace, there are some benefits to the overall quality of the experience if some of the virtual objects have a physical counterpart. For example if you would rest your arms on your virtual desc, it would be much more confortable if the physical desc matches the exacr same space. 
+
+This is kind of mixed reality the other way around. Not providing a vortual overlay to physical objects like AR does, but placing physical objects at the same space in VR where the virtual objects are so some of the environment is tangigle.
