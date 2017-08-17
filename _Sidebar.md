@@ -1,12 +1,14 @@
 [Home](https://github.com/cybergaukler/vrkspace/wiki)
 
 [Interface](https://github.com/cybergaukler/vrkspace/wiki/Mixed-Reality)
-* Screens
-* Environment
-    * Solo Mode
-    * Team Mode
-    * Presentation Mode
-* [Furniture](https://github.com/cybergaukler/vrkspace/wiki/Desc)
+* The virtual world
+    * Screens
+    * Interaction
+    * Environments
+        * Solo 
+        * Team
+        * Presentation
+* [The physical world](https://github.com/cybergaukler/vrkspace/wiki/Desc)
     * Desc
     * Chair
     * Keyboard
