@@ -1,2 +1,3 @@
 concept to place emoticons via gesture to avatars face
-![](https://imgur.com/gallery/OtMUs)
+
+![concept, not so much art](https://ibb.co/hTnyy6)
