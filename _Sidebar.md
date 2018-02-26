@@ -9,10 +9,11 @@
         * Team
         * Presentation
 * [The physical world](https://github.com/cybergaukler/vrkspace/wiki/Desc)
-    * Desc
+    * Desk
     * Chair
     * Keyboard
-    * Button
+    * Glove
+    * File Browser
     * Pen
     * Mug
 * Voice Commands
