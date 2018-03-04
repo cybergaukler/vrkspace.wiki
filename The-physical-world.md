@@ -15,4 +15,4 @@ One of these physical items could be a 3D printed disk representing the virtual 
 The measuring can i.e. provide data about the borders of the table.
 
 ## Setup 2: Dedicated VRKSpace Desk
-
+![](https://preview.ibb.co/nCPqcn/6_EE81607_47_E5_4546_8_D82_08_D111_D8_F528.png)
