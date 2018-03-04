@@ -9,3 +9,10 @@ As stated bevore, the basic concept of the VRKSpace is purely Software based asp
 
 ## Setup 1: Desk and Smartphone for tracking
 ![](https://preview.ibb.co/fXbmXn/E044_C57_E_14_F8_4429_B28_E_98_BD085_F109_C.jpg)
+
+This setup constists of a smartphone doing the tracking and measuring, physical items with AR-Markers and a headset to display VR connected to a node server on the PC. The smartphone sends the data of the position the items to the server via websockets protocoll while the node server renders the virtual counterparts in VR.
+One of these physical items could be a 3D printed disk representing the virtual browser. The user can touch this item, move it around and use it to navigate the VRKSpace. Other such tracked items could be the keyboard, a pencil or coffee mug.
+The measuring can i.e. provide data about the borders of the table.
+
+## Setup 2: Dedicated VRKSpace Desk
+
