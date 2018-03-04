@@ -16,3 +16,6 @@ The measuring can i.e. provide data about the borders of the table.
 
 ## Setup 2: Dedicated VRKSpace Desk
 ![](https://preview.ibb.co/nCPqcn/6_EE81607_47_E5_4546_8_D82_08_D111_D8_F528.png)
+
+A dedicated desk could some of the functionality alreaddy build into the setup. A sensor array i.e. over the desk would replace the smartphone for tracking and the desk could have a keyboard holder capable of moving the keyboard out of the way when its not in use. Additional features of such a desk would be to enable it to rotate 90 degree so it would be flat against the wall making space for a standing VR experience, switching from desk mode to world mode.
+There also should be mounts for any controllers, the headset or a smartphone
