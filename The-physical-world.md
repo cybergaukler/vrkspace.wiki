@@ -7,6 +7,11 @@ This is kind of mixed reality the other way around. Not providing a virtual over
 
 As stated bevore, the basic concept of the VRKSpace is purely Software based aspiring to support as many VR devices as possible with a really low entry point. With this in mind, here are some example setups that can enrich the overall experience by mixing in physical objects.
 
+## Setup 0: A regular desk
+![](https://image.ibb.co/d9Voxn/4_C72_FE06_2_A6_A_4_BB8_9_AC9_2_AABD04_FFB7_E.jpg)
+
+On a regular desk you could calibrate the desks position by placing the controllers at the edge of the desk when you enter VR. That way the dimensions of the desk can be saved and the virtual desk can encompass the same space as the physical one.
+
 ## Setup 1: Desk and Smartphone for tracking
 ![](https://preview.ibb.co/fXbmXn/E044_C57_E_14_F8_4429_B28_E_98_BD085_F109_C.jpg)
 
