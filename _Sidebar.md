@@ -1,6 +1,6 @@
 [Home](https://github.com/cybergaukler/vrkspace/wiki)
 
-[Interface](https://github.com/cybergaukler/vrkspace/wiki/Mixed-Reality)
+[Interface](https://github.com/cybergaukler/vrkspace/wiki/The-Interface)
 * The virtual world
     * [Screens](https://github.com/cybergaukler/vrkspace/wiki/Screens)
     * Interaction
