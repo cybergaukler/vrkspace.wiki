@@ -8,6 +8,7 @@
         * Solo 
         * Team
         * Presentation
+    * Interaction
 * [The physical world](https://github.com/cybergaukler/vrkspace/wiki/The-physical-world)
     * Desk
     * Chair
@@ -31,6 +32,5 @@ Supported Devices
 Code
 
 Experimentals
-
 
 
