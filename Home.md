@@ -1,11 +1,10 @@
 Welcome to the vrkspace wiki!
 
 # The vision:
-* To be able as a software developer to work from home in a virtual office instead of taking a 30+ minute drive in a self driving car. 
-* To be more productive with almost limitless virtual screen space for code, cheat sheets, communications and output devices.
-* To still be able to collaborate and interact with coworkers as if in a real office
-* To expand into other professions beyond software developement that make people more productive working from a virtual desk rather then a physical one
-* To expand into a highly efficient environment for self learning, classroom learning and teaching in VR
+* 3 years from now as a software developer I want to work from home in a virtual office instead of taking a 30+ minute drive in a self driving car. 
+* The virtual workspace should lead to a higher productivity with almost limitless virtual screen space for code, cheat sheets, communications and output devices.
+* By giving it a a multi user component the user of the workspace can easily switch between working in isolation mode or to be able to collaborate and interact with coworkers as if in a real office
+* It should be expandable into other professions beyond software developement that make people more productive working, learning or communicating from a virtual desk rather then a physical one
 * To build a broad community by keeping the plattform open to contributors of various fields like web developers, 3D designers, educators and communicators 
 
 
