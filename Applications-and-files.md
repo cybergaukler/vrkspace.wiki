@@ -5,10 +5,8 @@ So to try this out, there should be the following elements that make up the syes
 
 # Assistant
 A bunch of functions to perform tasks of a certain nature like working on code, watching a movie, communicating and so on.
-## Representation
-The assistant is represented by an icon that resides in the themes /icon folder
-## Desktop behavior 
-The assistant icon can be placed anywhere on the desktop
+* Representation: The assistant is represented by an icon that resides in the themes /icon folder
+* Desktop behavior: The assistant icon can be placed anywhere on the desktop
 
 
 # Collection 
