@@ -8,7 +8,7 @@
         * Solo 
         * Team
         * Presentation
-    * Interaction
+    * [Applications and files](https://github.com/cybergaukler/vrkspace/wiki/Applications-and-files)
 * [The physical world](https://github.com/cybergaukler/vrkspace/wiki/The-physical-world)
     * Desk
     * Chair
