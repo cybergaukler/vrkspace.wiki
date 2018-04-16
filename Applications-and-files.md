@@ -3,10 +3,12 @@ For example instead of having whatsapp, facebook, skype and discord in seperate 
 
 So to try this out, there should be the following elements that make up the syestem
 
-# Assistant
+## Assistant
 A bunch of functions to perform tasks of a certain nature like working on code, watching a movie, communicating and so on.
 * Representation: The assistant is represented by an icon that resides in the themes /icons-assistants folder as a 3D Object.
-* Behavior: The assistant icon can be placed anywhere on the desktop
+* Behavior: 
+  * Desktop: The assistant icon can be placed anywhere on the desktop
+  * Structure: The assistant can have modules that also function like assistants. For example the configuration assistant can have a module grid to configure the grid.
 
 
 
