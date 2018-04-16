@@ -15,7 +15,7 @@ Bundels up various resources. It functions much like a directory on a regular op
 * Representation: The assistant is represented by an icon that resides in the themes /icon-collection folder as a 3D object. For collections that incorporate the same kind of resources (i.e. a collection of images) it should be somewhat customizable by the user (i.e. choosing a color for the photo album and choosing one of the images for the front cover)
 * Behavior: The assistant icon can be placed anywhere on the desktop
 
-#Resource
+# Resource
 Resources are the equivalent to a single document in a regular operating system. They usually have a type like image, movie, code-file or contact.
 * Representation: Each type of resource comes with its own 3D representation. Usually its assistant is represented by an icon that resides in the themes /icon folder
 * Behavior : The assistant icon can be placed anywhere on the desktop
